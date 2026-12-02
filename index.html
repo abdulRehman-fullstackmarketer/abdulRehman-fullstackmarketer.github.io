@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdul Rehman — Web Application Developer. React, Next.js, WordPress, Shopify, on-page SEO, and Google Ads tracking. Based in Lahore.">
+  <meta name="author" content="Abdul Rehman">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f4f2ec" id="metaThemeColor">
+  <title>Abdul Rehman — Web Application Developer</title>
+  <link rel="canonical" href="https://abdulrehman-fullstackmarketer.github.io/">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ar-theme-v1");
+        var theme = saved === "dark" || saved === "light" ? saved : "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.classList.add("page-enter");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Abdul Rehman">
+  <meta property="og:title" content="Abdul Rehman — Web Application Developer">
+  <meta property="og:description" content="Web Application Developer shipping React, Next.js, WordPress, and Shopify sites from Lahore.">
+  <meta property="og:url" content="https://abdulrehman-fullstackmarketer.github.io/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Abdul Rehman — Web Application Developer">
+  <meta name="twitter:description" content="React, Next.js, WordPress, Shopify, on-page SEO, and Google Ads tracking.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdul Rehman",
+    "url": "https://abdulrehman-fullstackmarketer.github.io/",
+    "jobTitle": "Web Application Developer",
+    "description": "Web application developer building React, Next.js, WordPress, and Shopify sites, with on-page SEO and Google Ads tracking.",
+    "email": "mailto:abdul.re445@gmail.com",
+    "telephone": "+92-336-4265851",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lahore",
+      "addressCountry": "PK"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "National College of Business Administration & Economics"
+    },
+    "sameAs": [
+      "https://github.com/abdulRehman-fullstackmarketer"
+    ],
+    "knowsAbout": ["React", "Next.js", "Vue", "Angular", "WordPress", "WooCommerce", "Shopify", "JavaScript", "TypeScript", "On-page SEO", "Google Ads"]
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230b0c0d'/%3E%3Ctext x='50' y='68' font-size='48' font-family='Georgia,serif' font-weight='600' text-anchor='middle' fill='%236fcf97'%3EA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261203ar">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#hero" aria-label="Abdul Rehman — home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-name">Abdul Rehman</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="theme-toggle-label" id="themeLabel">Dark</span>
+        </button>
+        <a class="nav-resume" href="https://github.com/abdulRehman-fullstackmarketer" target="_blank" rel="noopener">GitHub</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          Web application developer · open for remote work
+        </p>
+        <h1 class="hero-name reveal">
+          Abdul <span class="accent">Rehman</span>
+        </h1>
+        <p class="hero-role reveal">Web Application Developer</p>
+        <p class="hero-lead reveal">
+          I design and ship responsive web applications — React and Next.js interfaces,
+          WordPress and Shopify stores, and front ends that stay usable on mobile.
+        </p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#contact">Discuss a project</a>
+          <a class="btn btn-ghost" href="#work">See recent work</a>
+        </div>
+        <p class="hero-meta reveal">
+          <span>Lahore, Pakistan · UTC+5</span>
+          <span class="hero-meta-dot" aria-hidden="true"></span>
+          <a href="https://github.com/abdulRehman-fullstackmarketer" target="_blank" rel="noopener">GitHub</a>
+          <span class="hero-meta-dot" aria-hidden="true"></span>
+          <a href="mailto:abdul.re445@gmail.com">abdul.re445@gmail.com</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <div class="container stats-grid">
+        <article class="stat reveal">
+          <span class="stat-number">9+</span>
+          <div class="stat-body">
+            <span class="stat-label">Years of experience</span>
+            <span class="stat-hint">Front end, WordPress &amp; stores</span>
+          </div>
+        </article>
+        <article class="stat reveal">
+          <span class="stat-number">4</span>
+          <div class="stat-body">
+            <span class="stat-label">Recent live sites</span>
+            <span class="stat-hint">Named client work below</span>
+          </div>
+        </article>
+        <article class="stat reveal">
+          <span class="stat-number">3</span>
+          <div class="stat-body">
+            <span class="stat-label">Companies</span>
+            <span class="stat-hint">adHamster, Sofizar, Pantera</span>
+          </div>
+        </article>
+        <article class="stat reveal">
+          <span class="stat-number">BSCS</span>
+          <div class="stat-body">
+            <span class="stat-label">Degree</span>
+            <span class="stat-hint">NCBA&amp;E · GPA 3.03</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-copy">
+            <p class="section-eyebrow reveal">About</p>
+            <h2 class="section-title about-title reveal">Responsive front ends and stores that are easy to run</h2>
+            <p class="lede reveal">
+              I'm a web application developer. Since March 2021 I've been at adHamster, building
+              React interfaces, WordPress and Shopify sites, and mobile-friendly themes. I work from Lahore, Pakistan.
+            </p>
+            <p class="muted reveal">
+              Before that I shipped React, TypeScript, Angular, and WooCommerce work at Sofizar,
+              and turned Photoshop layouts into WordPress themes at Pantera Energy.
+            </p>
+          </div>
+          <ul class="about-facts reveal">
+            <li>
+              <span class="fact-label">Currently</span>
+              <span class="fact-value">Web Application Developer at adHamster</span>
+            </li>
+            <li>
+              <span class="fact-label">Stack</span>
+              <span class="fact-value">React · Next.js · Vue · WordPress · Shopify</span>
+            </li>
+            <li>
+              <span class="fact-label">Education</span>
+              <span class="fact-value">BSCS — NCBA&amp;E · GPA 3.03</span>
+            </li>
+            <li>
+              <span class="fact-label">Based</span>
+              <span class="fact-value">Lahore, Pakistan · UTC+5</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-soft">
+      <div class="container">
+        <p class="section-eyebrow reveal">Services</p>
+        <h2 class="section-title reveal">How I can help</h2>
+        <div class="systems-list">
+          <article class="system reveal">
+            <div class="system-index">01</div>
+            <div class="system-body">
+              <h3>React &amp; Next.js front ends</h3>
+              <p>Component-based interfaces, state management, and documented front-end standards that a team can keep extending.</p>
+              <div class="tags">
+                <span>React</span><span>Next.js</span><span>TypeScript</span>
+              </div>
+            </div>
+          </article>
+          <article class="system reveal">
+            <div class="system-index">02</div>
+            <div class="system-body">
+              <h3>WordPress &amp; WooCommerce</h3>
+              <p>Custom themes, Advanced Custom Fields layouts, post types, taxonomies, widgets, and online stores.</p>
+              <div class="tags">
+                <span>WordPress</span><span>WooCommerce</span><span>ACF</span>
+              </div>
+            </div>
+          </article>
+          <article class="system reveal">
+            <div class="system-index">03</div>
+            <div class="system-body">
+              <h3>Shopify and site builds</h3>
+              <p>Storefronts and marketing sites on Shopify, plus Wix and Squarespace when that is the right fit.</p>
+              <div class="tags">
+                <span>Shopify</span><span>Wix</span><span>Squarespace</span>
+              </div>
+            </div>
+          </article>
+          <article class="system reveal">
+            <div class="system-index">04</div>
+            <div class="system-body">
+              <h3>On-page SEO &amp; Google Ads</h3>
+              <p>On-page SEO, plus Google Ads events, conversion tracking, pixels, and account integration.</p>
+              <div class="tags">
+                <span>On-page SEO</span><span>Google Ads</span><span>Pixels</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="section-eyebrow reveal">Experience</p>
+        <h2 class="section-title reveal">Where I've made an impact</h2>
+        <div class="timeline">
+          <article class="role reveal">
+            <div class="role-meta">
+              <time>2021 – present</time>
+              <span class="badge">Current</span>
+            </div>
+            <h3>Web Application Developer</h3>
+            <p class="role-company">adHamster</p>
+            <ul>
+              <li>Design responsive web apps with CSS and Bootstrap, and check code so the experience stays solid.</li>
+              <li>Build user-friendly sites with WordPress, Shopify, and React, including mobile-friendly themes.</li>
+              <li>Use React's component model and state management, and keep front-end standards documented.</li>
+            </ul>
+            <div class="tags">
+              <span>React</span><span>WordPress</span><span>Shopify</span><span>Bootstrap</span>
+            </div>
+          </article>
+
+          <article class="role reveal">
+            <div class="role-meta"><time>2018 – 2020</time></div>
+            <h3>Web Developer</h3>
+            <p class="role-company">Sofizar (Constellation ck)</p>
+            <ul>
+              <li>Worked with designers and back-end developers to design, test, and improve web products.</li>
+              <li>Built single-page apps in React with ES6, TypeScript, Webpack, and Angular, using SCSS, LESS, and Bootstrap.</li>
+              <li>Created WooCommerce stores and WordPress themes with custom post types, taxonomies, and widgets.</li>
+            </ul>
+            <div class="tags">
+              <span>React</span><span>TypeScript</span><span>Angular</span><span>WooCommerce</span>
+            </div>
+          </article>
+
+          <article class="role reveal">
+            <div class="role-meta"><time>2017 – 2018</time></div>
+            <h3>Front End / WordPress Developer</h3>
+            <p class="role-company">Pantera Energy</p>
+            <ul>
+              <li>Designed layouts in Photoshop and built them in HTML5, CSS3, and JavaScript.</li>
+              <li>Converted PSD files into WordPress themes with Advanced Custom Fields.</li>
+              <li>Added user-input validation with JavaScript and jQuery.</li>
+            </ul>
+            <div class="tags">
+              <span>WordPress</span><span>HTML/CSS</span><span>jQuery</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section section-soft">
+      <div class="container">
+        <p class="section-eyebrow reveal">Work</p>
+        <h2 class="section-title reveal">Recent projects</h2>
+        <div class="systems-list">
+          <article class="system reveal">
+            <div class="system-index">01</div>
+            <div class="system-body">
+              <h3><a href="https://www.immersive-fox.com/" target="_blank" rel="noopener">Immersive Fox</a></h3>
+              <p>Recent project listed on my CV. Live site for Immersive Fox.</p>
+              <div class="tags">
+                <span>Live site</span><span>immersive-fox.com</span>
+              </div>
+            </div>
+          </article>
+          <article class="system reveal">
+            <div class="system-index">02</div>
+            <div class="system-body">
+              <h3><a href="https://www.batterymobile.ae/" target="_blank" rel="noopener">Battery Mobile</a></h3>
+              <p>Recent project listed on my CV. Live site for Battery Mobile in the UAE.</p>
+              <div class="tags">
+                <span>Live site</span><span>batterymobile.ae</span>
+              </div>
+            </div>
+          </article>
+          <article class="system reveal">
+            <div class="system-index">03</div>
+            <div class="system-body">
+              <h3><a href="https://wogstudio.com/" target="_blank" rel="noopener">Wog Studio</a></h3>
+              <p>Recent project listed on my CV. Live site for Wog Studio.</p>
+              <div class="tags">
+                <span>Live site</span><span>wogstudio.com</span>
+              </div>
+            </div>
+          </article>
+          <article class="system reveal">
+            <div class="system-index">04</div>
+            <div class="system-body">
+              <h3><a href="https://venuscosmetics.co.uk/" target="_blank" rel="noopener">Venus Cosmetics</a></h3>
+              <p>Recent project listed on my CV. Live site for Venus Cosmetics in the UK.</p>
+              <div class="tags">
+                <span>Live site</span><span>venuscosmetics.co.uk</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="section-eyebrow reveal">Skills</p>
+        <h2 class="section-title reveal">Tools I've used in production</h2>
+        <div class="tools-grid">
+          <article class="tool-card reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Languages</h3>
+            </div>
+            <div class="tags">
+              <span class="tag-accent">JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>SCSS</span>
+            </div>
+          </article>
+
+          <article class="tool-card reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>
+              </span>
+              <h3>Frameworks</h3>
+            </div>
+            <div class="tags">
+              <span>React</span><span>Next.js</span><span>Vue</span><span>Angular</span><span>Bootstrap</span>
+            </div>
+          </article>
+
+          <article class="tool-card reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h3M13 14h3" stroke-linecap="round"/></svg>
+              </span>
+              <h3>CMS &amp; stores</h3>
+            </div>
+            <div class="tags">
+              <span>WordPress</span><span>WooCommerce</span><span>Shopify</span><span>Wix</span><span>Squarespace</span>
+            </div>
+          </article>
+
+          <article class="tool-card reveal">
+            <div class="tool-card-head">
+              <span class="tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M12 4v16" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+              </span>
+              <h3>SEO, ads &amp; workflow</h3>
+            </div>
+            <div class="tags">
+              <span class="tag-accent">On-page SEO</span><span>Google Ads</span><span>Pixels</span><span>Git</span><span>Webpack</span><span>jQuery</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <p class="section-eyebrow reveal">Contact</p>
+        <div class="contact-top reveal">
+          <div class="contact-main">
+            <h2 class="section-title contact-title">Let's build the next one</h2>
+            <p class="contact-copy">
+              Open for React and Next.js front ends, WordPress and WooCommerce, Shopify, and on-page SEO or Google Ads tracking. Send a short brief by email or WhatsApp.
+            </p>
+          </div>
+          <div class="contact-cta">
+            <a class="btn btn-primary" href="mailto:abdul.re445@gmail.com">Email me</a>
+            <a class="btn btn-ghost" href="https://wa.me/923364265851" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        <ul class="contact-links reveal">
+          <li>
+            <span class="contact-link-label">Email</span>
+            <a href="mailto:abdul.re445@gmail.com">abdul.re445@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-link-label">WhatsApp</span>
+            <a href="https://wa.me/923364265851" target="_blank" rel="noopener">0336 4265851</a>
+          </li>
+          <li>
+            <span class="contact-link-label">GitHub</span>
+            <a href="https://github.com/abdulRehman-fullstackmarketer" target="_blank" rel="noopener">github.com/abdulRehman-fullstackmarketer</a>
+          </li>
+          <li>
+            <span class="contact-link-label">Based</span>
+            <span class="contact-plain">Lahore, Pakistan · UTC+5</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Abdul Rehman. All rights reserved.</p>
+      <p class="footer-note">GitHub <a href="https://github.com/abdulRehman-fullstackmarketer" target="_blank" rel="noopener">abdulRehman-fullstackmarketer</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=20261203ar"></script>
+</body>
+</html>
